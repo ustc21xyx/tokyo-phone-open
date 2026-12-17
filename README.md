@@ -58,6 +58,10 @@ cd tokyo-phone-open
 | [backend/src/engine](backend/src/engine) | 角色、记忆、世界时间、剧情、社交、绘图与存档 |
 | [backend/test](backend/test) | 使用隔离环境的 Node.js 测试 |
 
+## 参与贡献
+
+报告问题或讨论想法无需签署协议。提交代码或文档前，请阅读[贡献指南](CONTRIBUTING.md)和[贡献者许可协议 v1.0](CLA.md)。贡献者保留版权，同时额外授权项目所有者将贡献用于私人、闭源及商业版本并再许可。每位贡献者在各自参与的 PR 中单独确认。
+
 ## 许可
 
 Tokyo Phone Open 的项目代码按 [GNU AGPL v3.0 only](LICENSE) 提供。修改后通过网络提供服务时，请在服务界面向远程用户提供获取所运行版本完整对应源码的入口。第三方依赖和工具保留各自的许可证。请使用自己有权使用和分发的预设、角色素材和媒体。
