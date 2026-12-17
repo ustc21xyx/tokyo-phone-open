@@ -1,0 +1,21 @@
+{
+  "name": "tokyo-phone-backend",
+  "version": "1.7.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": {"node": ">=22.16.0"},
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "test": "node --test",
+    "import": "node --env-file-if-exists=.env bin/admin.js import"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "google-auth-library": "^11.3.4",
+    "ipaddr.js": "^2.5.0",
+    "multer": "^2.1.1",
+    "undici": "^7.30.2",
+    "uuid": "^11.1.1"
+  }
+}

@@ -1,0 +1,49 @@
+# Local credentials and configuration
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+local.properties
+secrets.properties
+*.token
+.app_token
+
+# Build products and local IDE files
+.gradle/
+.kotlin/
+build/
+dist/
+.idea/
+.DS_Store
+*.apk
+*.aab
+*.dmg
+*.pkg
+*.app/
+
+# Running service data
+/data/
+/backend/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Account service runtime
+node_modules/
+/backend/.env*
+!/backend/.env.example
+
+# Private data, local exports and temporary files
+*.sqlite*
+*.db-journal
+*.bak
+*.log
+*.pem
+*.key
+*.pfx
+*.idsig
+/build-artifacts/
+/legacy/
+/worktrees/
